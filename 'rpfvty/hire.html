@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hire Freelancer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" style="padding:60px 0">
+
+  <h1 id="freelancerName">Имя</h1>
+  <p id="freelancerRole">Роль</p>
+
+  <div class="hire-box">
+    <div class="hire-form">
+      <h2>Создать заказ</h2>
+
+      <input type="text" id="projectTitle" placeholder="Название проекта">
+      <textarea id="projectDesc" placeholder="Описание задачи"></textarea>
+
+      <input type="number" id="budget" placeholder="Бюджет ($)">
+
+      <button class="main-btn" id="sendRequest">Отправить заказ</button>
+    </div>
+
+    <div class="chat-box">
+      <h2>Чат</h2>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <div class="chat-input">
+        <input type="text" id="chatInput" placeholder="Написать сообщение...">
+        <button id="sendMsg">➤</button>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="hire.js"></script>
+</body>
+</html>

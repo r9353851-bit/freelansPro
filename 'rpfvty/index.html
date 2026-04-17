@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelance Mini Platform</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css" />
+</head>
+<body>
+  <div class="bg-blur blur-1"></div>
+  <div class="bg-blur blur-2"></div>
+  <div class="bg-grid"></div>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        FreeLance<span>Pro</span>
+      </a>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#home">Главная</a>
+        <a href="#categories">Категории</a>
+        <a href="#freelancers">Фрилансеры</a>
+        <a href="#projects">Проекты</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="ghost-btn">Войти</button>
+        <button class="main-btn">Начать</button>
+        <button class="burger" id="burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="container hero-wrap">
+        <div class="hero-left" data-aos="fade-up" data-aos-duration="1000">
+          <p class="mini-badge">Платформа нового поколения</p>
+          <h1>
+            Найди <span>лучшего фрилансера</span>
+            для своего проекта быстро и красиво
+          </h1>
+          <p class="hero-text">
+            Профессиональная mini freelance platform с премиальным дизайном,
+            удобным поиском, карточками специалистов, рейтингом и современным UI.
+          </p>
+
+          <div class="hero-buttons">
+            <button class="main-btn">Найти исполнителя</button>
+            <button class="glass-btn">Разместить заказ</button>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-card">
+              <h3>12K+</h3>
+              <p>Фрилансеров</p>
+            </div>
+            <div class="stat-card">
+              <h3>8.5K+</h3>
+              <p>Проектов</p>
+            </div>
+            <div class="stat-card">
+              <h3>4.9</h3>
+              <p>Средний рейтинг</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right" data-aos="zoom-in" data-aos-duration="1200">
+          <div class="hero-card main-hero-card">
+            <div class="hero-card-top">
+              <span class="online-dot"></span>
+              <span>Top Rated Freelancer</span>
+            </div>
+
+            <div class="profile-box">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=500&q=80" alt="freelancer" />
+              <div>
+                <h3>Alex Morgan</h3>
+                <p>UI/UX Designer • Frontend</p>
+                <div class="stars">★★★★★ <span>4.9</span></div>
+              </div>
+            </div>
+
+            <div class="skill-list">
+              <span>Figma</span>
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+
+            <div class="price-box">
+              <div>
+                <small>Ставка</small>
+                <h4>$35/час</h4>
+              </div>
+              <button class="main-btn small-btn open-modal" data-name="Alex Morgan" data-role="UI/UX Designer • Frontend" data-rate="$35/час" data-rating="4.9">Нанять</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+   
+    <section class="search-section">
+      <div class="container">
+        <div class="search-box" data-aos="fade-up">
+          <div class="search-field">
+            <label>Поиск по навыкам</label>
+            <input type="text" id="searchInput" placeholder="Например: designer, frontend, react..." />
+          </div>
+
+          <div class="search-field">
+            <label>Категория</label>
+            <select id="categoryFilter">
+              <option value="all">Все</option>
+              <option value="design">Дизайн</option>
+              <option value="frontend">Frontend</option>
+              <option value="backend">Backend</option>
+              <option value="marketing">Маркетинг</option>
+            </select>
+          </div>
+
+          <div class="search-field">
+            <label>Рейтинг</label>
+            <select id="ratingFilter">
+              <option value="all">Любой</option>
+              <option value="4.8">4.8+</option>
+              <option value="4.7">4.7+</option>
+              <option value="4.5">4.5+</option>
+            </select>
+          </div>
+
+          <button class="main-btn search-btn" id="applyFilter">Найти</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="mini-badge">Популярные направления</p>
+          <h2>Категории платформы</h2>
+          <p>Самые востребованные услуги для клиентов и компаний.</p>
+        </div>
+
+        <div class="categories-grid">
+          <div class="category-card" data-aos="fade-up" data-aos-delay="0">
+            <div class="category-icon">🎨</div>
+            <h3>UI/UX Design</h3>
+            <p>Прототипы, Figma, мобильные и веб интерфейсы.</p>
+          </div>
+
+          <div class="category-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="category-icon">💻</div>
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript, React, адаптивная верстка.</p>
+          </div>
+
+          <div class="category-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="category-icon">⚙️</div>
+            <h3>Backend</h3>
+            <p>API, Node.js, базы данных, админ панели и логика.</p>
+          </div>
+
+          <div class="category-card" data-aos="fade-up" data-aos-delay="300">
+            <div class="category-icon">📈</div>
+            <h3>Marketing</h3>
+            <p>Продвижение, реклама, аналитика, рост бренда.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREELANCERS -->
+    <section class="section" id="freelancers">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="mini-badge">Лучшие специалисты</p>
+          <h2>Top Rated Freelancers</h2>
+          <p>Выбирай сильных исполнителей по рейтингу, навыкам и ставке.</p>
+        </div>
+
+        <div class="freelancer-grid" id="freelancerGrid">
+          <div class="freelancer-card" data-category="design" data-rating="4.9" data-skills="design figma ui ux web">
+            <div class="top-line">
+              <span class="verified">PRO</span>
+              <span class="fav-btn">♡</span>
+            </div>
+            <img class="avatar" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Anna" />
+            <h3>Anna Lee</h3>
+            <p class="role">Senior UI/UX Designer</p>
+            <div class="stars">★★★★★ <span>4.9</span></div>
+            <div class="skills">
+              <span>Figma</span>
+              <span>UI</span>
+              <span>UX</span>
+              <span>Web</span>
+            </div>
+            <div class="card-bottom">
+              <div>
+                <small>От</small>
+                <h4>$40/час</h4>
+              </div>
+                                <button class="main-btn small-btn hire-btn"
+                    data-name="Anna Lee"
+                    data-role="Senior UI/UX Designer">
+                    Нанять
+                    </button>
+            </div>
+          </div>
+
+          <div class="freelancer-card" data-category="frontend" data-rating="4.8" data-skills="frontend html css javascript react">
+            <div class="top-line">
+              <span class="verified">TOP</span>
+              <span class="fav-btn">♡</span>
+            </div>
+            <img class="avatar" src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=500&q=80" alt="Daniel" />
+            <h3>Daniel Fox</h3>
+            <p class="role">Frontend Developer</p>
+            <div class="stars">★★★★★ <span>4.8</span></div>
+            <div class="skills">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JS</span>
+              <span>React</span>
+            </div>
+            <div class="card-bottom">
+              <div>
+                <small>От</small>
+                <h4>$32/час</h4>
+              </div>
+              <button class="main-btn small-btn open-modal" data-name="Daniel Fox" data-role="Frontend Developer" data-rate="$32/час" data-rating="4.8">Подробнее</button>
+            </div>
+          </div>
+
+          <div class="freelancer-card" data-category="backend" data-rating="4.7" data-skills="backend node api express database">
+            <div class="top-line">
+              <span class="verified">PRO</span>
+              <span class="fav-btn">♡</span>
+            </div>
+            <img class="avatar" src="https://images.unsplash.com/photo-1504593811423-6dd665756598?auto=format&fit=crop&w=500&q=80" alt="Michael" />
+            <h3>Michael Ray</h3>
+            <p class="role">Backend Developer</p>
+            <div class="stars">★★★★★ <span>4.7</span></div>
+            <div class="skills">
+              <span>Node.js</span>
+              <span>API</span>
+              <span>MongoDB</span>
+              <span>Express</span>
+            </div>
+            <div class="card-bottom">
+              <div>
+                <small>От</small>
+                <h4>$38/час</h4>
+              </div>
+              <button class="main-btn small-btn open-modal" data-name="Michael Ray" data-role="Backend Developer" data-rate="$38/час" data-rating="4.7">Подробнее</button>
+            </div>
+          </div>
+
+          <div class="freelancer-card" data-category="marketing" data-rating="4.6" data-skills="marketing seo ads brand growth">
+            <div class="top-line">
+              <span class="verified">HOT</span>
+              <span class="fav-btn">♡</span>
+            </div>
+            <img class="avatar" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=500&q=80" alt="Sophie" />
+            <h3>Sophie Stone</h3>
+            <p class="role">Digital Marketer</p>
+            <div class="stars">★★★★★ <span>4.6</span></div>
+            <div class="skills">
+              <span>SEO</span>
+              <span>Ads</span>
+              <span>SMM</span>
+              <span>Brand</span>
+            </div>
+            <div class="card-bottom">
+              <div>
+                <small>От</small>
+                <h4>$27/час</h4>
+              </div>
+              <button class="main-btn small-btn open-modal" data-name="Sophie Stone" data-role="Digital Marketer" data-rate="$27/час" data-rating="4.6">Подробнее</button>
+            </div>
+          </div>
+        </div>
+
+        <p class="empty-message" id="emptyMessage">Ничего не найдено. Попробуй другой запрос.</p>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="mini-badge">Готовые задачи</p>
+          <h2>Featured Projects</h2>
+          <p>Примеры проектов, которые заказчики размещают на платформе.</p>
+        </div>
+
+        <div class="projects-grid">
+          <div class="project-card" data-aos="fade-up">
+            <span class="project-tag">Web Design</span>
+            <h3>Landing page for startup</h3>
+            <p>Нужно сделать современный лендинг с premium UI, адаптацией и красивыми анимациями.</p>
+            <div class="project-info">
+              <span>Бюджет: $350</span>
+              <span>Срок: 5 дней</span>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up" data-aos-delay="100">
+            <span class="project-tag">Frontend</span>
+            <h3>Portfolio Website</h3>
+            <p>Создать сайт-портфолио на HTML, CSS, JS с фильтрами, карточками и мобильной версией.</p>
+            <div class="project-info">
+              <span>Бюджет: $420</span>
+              <span>Срок: 7 дней</span>
+            </div>
+          </div>
+
+          <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+            <span class="project-tag">Backend</span>
+            <h3>Admin Panel API</h3>
+            <p>Нужен backend для mini платформы: авторизация, роли, CRUD и база данных.</p>
+            <div class="project-info">
+              <span>Бюджет: $700</span>
+              <span>Срок: 10 дней</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head" data-aos="fade-up">
+          <p class="mini-badge">Отзывы</p>
+          <h2>Что говорят клиенты</h2>
+          <p>Высокий уровень доверия и качественная работа специалистов.</p>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card" data-aos="fade-up">
+            <p>
+              “Очень сильный дизайн и удобная структура. Нашли специалиста буквально за 1 день.”
+            </p>
+            <h4>— David, Startup Founder</h4>
+          </div>
+
+          <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+            <p>
+              “Платформа выглядит дорого и профессионально. Интерфейс прям как у реального стартапа.”
+            </p>
+            <h4>— Amelia, Product Manager</h4>
+          </div>
+
+          <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+            <p>
+              “Понравились рейтинг, карточки, анимации и общий premium стиль. Очень красиво.”
+            </p>
+            <h4>— Ethan, Agency Owner</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="cta-section">
+      <div class="container cta-box" data-aos="zoom-in">
+        <div>
+          <p class="mini-badge">Начни сейчас</p>
+          <h2>Запусти свой проект уже сегодня</h2>
+          <p>Находи специалистов, собирай команду и развивай свой продукт быстрее.</p>
+        </div>
+        <button class="main-btn">Создать заказ</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-wrap">
+      <div class="footer-brand">
+        <a href="#" class="logo">
+          <span class="logo-dot"></span>
+          FreeLance<span>Pro</span>
+        </a>
+        <p>Премиальная mini freelance platform для поиска лучших исполнителей.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Навигация</h4>
+        <a href="#home">Главная</a>
+        <a href="#freelancers">Фрилансеры</a>
+        <a href="#projects">Проекты</a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Контакты</h4>
+        <a href="https://web.telegram.org/a/#7630827190">Telegram</a>
+        <a href="https://www.instagram.com/direct/t/17848626759050257/">Instagram</a>
+        <a href="https://mail.google.com/mail/u/0/#inbox  ">Email</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 FreeLancePro. Все права защищены.</p>
+    </div>
+  </footer>
+
+
+  <div class="modal" id="profileModal">
+    <div class="modal-box">
+      <button class="close-modal" id="closeModal">✕</button>
+      <div class="modal-content">
+        <h2 id="modalName">Имя</h2>
+        <p id="modalRole">Роль</p>
+        <div class="modal-details">
+          <div class="detail-item">
+            <span>Ставка</span>
+            <strong id="modalRate">$0/час</strong>
+          </div>
+          <div class="detail-item">
+            <span>Рейтинг</span>
+            <strong id="modalRating">4.9</strong>
+          </div>
+        </div>
+        <p class="modal-desc">
+          Профессиональный специалист с высоким рейтингом, современным подходом
+          к работе и сильными навыками в digital-направлении.
+        </p>
+        <button class="main-btn w-full" id="hireBtn">Отправить запрос</button>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <div class="toast" id="toast">Запрос успешно отправлен 🚀</div>
+
+
+<!-- CREATE ORDER MODAL -->
+<div class="modal" id="orderModal">
+  <div class="modal-box">
+    <button class="close-modal" id="closeOrderModal">✕</button>
+    <h2>Создать заказ</h2>
+
+    <div class="hire-form">
+      <input type="text" id="orderTitle" placeholder="Название проекта" />
+      <textarea id="orderDesc" placeholder="Описание"></textarea>
+      <input type="number" id="orderBudget" placeholder="Бюджет $" />
+
+      <button class="main-btn w-full" id="createOrderBtn">
+        Создать
+      </button>
+    </div>
+  </div>
+</div>
+
+
+  <div class="modal" id="chatModal">
+  <div class="modal-box" style="max-width:900px;">
+    <button class="close-modal" id="closeChat">✕</button>
+
+    <div class="hire-box">
+      
+      <!-- ЛЕВАЯ ЧАСТЬ -->
+      <div class="chat-users" id="chatUsers">
+        <h3>Диалоги</h3>
+      </div>
+
+      <!-- ПРАВАЯ ЧАСТЬ -->
+      <div class="chat-box">
+        <div class="chat-messages" id="chatMessages"></div>
+
+        <div class="chat-input">
+          <input type="text" id="chatInput" placeholder="Сообщение..." />
+          <button id="sendMessage">➤</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

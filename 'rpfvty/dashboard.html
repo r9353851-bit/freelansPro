@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Личный кабинет</h1>
+
+  <!-- СОЗДАНИЕ ЗАКАЗА -->
+  <div class="box">
+    <h2>Создать заказ</h2>
+
+    <input id="title" placeholder="Название">
+    <textarea id="desc" placeholder="Описание"></textarea>
+    <input id="budget" placeholder="Бюджет">
+
+    <button id="createOrder">Создать</button>
+  </div>
+
+  <!-- МОИ ЗАКАЗЫ -->
+  <div class="box">
+    <h2>Мои заказы</h2>
+    <div id="orders"></div>
+  </div>
+
+  <button id="logout">Выйти</button>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
